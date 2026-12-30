@@ -23,7 +23,7 @@ These kits belong here but have not moved yet. Until then their downloads are in
 | `limestone-rocks` | crusader, medieval, mmorpg, worldgen | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/limestone-rocks.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/limestone-rocks) |
 | `moss` | mmorpg, worldgen | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/moss.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/moss) |
 | `river-stones` | mmorpg, worldgen | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/river-stones.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/river-stones) |
-| `surface-detail` | mmorpg, worldgen | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/surface-detail.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/surface-detail) |
+| `surface-detail` | mmorpg, raid-defense, worldgen | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/surface-detail.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/surface-detail) |
 | `woodland-bushes` | crusader, medieval, worldgen | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/woodland-bushes.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/woodland-bushes) |
 
 ## Licence
