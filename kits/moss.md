@@ -2,7 +2,7 @@
 
 ![Cushions of moss over stone](moss.jpg)
 
-Thin, feathered cushion moss for Greyhaven's graveyards and ruins ([#554](https://github.com/moritzbrantner/asset-tooling/issues/554)), built to the [kit standard](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/kit-standard.md): seven generic pieces to lay over stone and shady ground, with ragged cut-out edges, matched to the moss painted on the [gravestones](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/gravestones.md) and [monuments](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/monuments.md). It is a reproducible Blender recipe, [`recipes/moss.py`](recipes/moss.py), released as `moss` (`moss.kit.tar`). No game places it yet.
+Thin, feathered cushion moss for Greyhaven's graveyards and ruins ([#554](https://github.com/moritzbrantner/asset-tooling/issues/554)), built to the [kit standard](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/kit-standard.md): seven generic pieces to lay over stone and shady ground, with ragged cut-out edges, matched to the moss painted on the [gravestones](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/gravestones.md) and [monuments](https://github.com/moenarch-games/mmorpg/blob/develop/kits/monuments.md). It is a reproducible Blender recipe, [`recipes/moss.py`](recipes/moss.py), released as `moss` (`moss.kit.tar`). No game places it yet.
 
 ## Build
 
