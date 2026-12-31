@@ -5,7 +5,7 @@
 // a Blender, `ktx` is available and the rock scans are hydrated.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { assertMossSites, assertTrunk } from "../../../asset-tooling/test/attach-site-checks.ts";
+import { assertMossSites } from "../../../asset-tooling/test/attach-site-checks.ts";
 import { assertConvexPieces, convexFit } from "../../../asset-tooling/test/convex-pieces-checks.ts";
 import os from "node:os";
 import path from "node:path";

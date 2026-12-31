@@ -10,11 +10,11 @@ type Options = Parameters<typeof runGameKit>[0];
 export const readRecipe = (name: string) => readKitRecipe(path.join(import.meta.dirname, "recipes"), name);
 
 /** The command line of a kit whose build packs `tar` and returns its descriptor. */
-export function releaseKit({ name, tar, budget, build }: {
-  name: string; tar: string; budget: Options["budget"]; build: (options: { outDir: string; log: (line: string) => void }) => Promise<Awaited<ReturnType<Options["build"]>> & { descriptor: unknown }>;
+export function releaseKit({ name, tar, budget, files = [], build }: {
+  name: string; tar: string; budget: Options["budget"]; /** What the release has beside the usual files. */ files?: string[]; build: (options: { outDir: string; log: (line: string) => void }) => Promise<Awaited<ReturnType<Options["build"]>> & { descriptor: unknown }>;
 }) {
   return runGameKit({
-    repository: REPOSITORY, name, budget, files: [tar, `${tar}.sha256`, "export.ref.json", "descriptor.json"],
+    repository: REPOSITORY, name, budget, files: [tar, `${tar}.sha256`, "export.ref.json", "descriptor.json", ...files],
     build: async (options) => {
       const built = await build(options);
       await writeFile(path.join(path.dirname(built.bundleDir), "descriptor.json"), `${JSON.stringify(built.descriptor, null, 2)}\n`);

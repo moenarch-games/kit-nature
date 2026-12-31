@@ -35,7 +35,7 @@ import type { AssetRef } from "asset-tooling/operations.ts";
 import { GREYHAVEN_MOSS, kitSurfaceDetail, writeVertexMasks, type KitSurfaceDetailSpec } from "asset-tooling/surface-detail.ts";
 import { ROCK_MOSS_MASK, withLightingAttributes } from "asset-tooling/scripts/baked-rock-kit.ts";
 import { CONVEX_PIECES_RULE, convexLineage, convexPieces } from "asset-tooling/scripts/convex-pieces.ts";
-import { TERRAIN_KTX2, TERRAIN_TEXTURE_POLICY, encodeKtx2 } from "asset-tooling/scripts/build-greyhaven-terrain.ts";
+import { TERRAIN_KTX2, TERRAIN_TEXTURE_POLICY, encodeKtx2 } from "./greyhaven-terrain.ts";
 import type { TextureEncoding } from "asset-tooling/scripts/pack-downloads.ts";
 
 import { TOOLING as ROOT } from "asset-tooling/game-kit.ts";
