@@ -3,7 +3,7 @@
 // The build skips unless ASSET_TOOLING_BLENDER names a Blender.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { assertMossSites, assertTrunk } from "../../../asset-tooling/test/attach-site-checks.ts";
+import { assertMossSites } from "../../../asset-tooling/test/attach-site-checks.ts";
 import os from "node:os";
 import path from "node:path";
 import { mkdtemp, readFile, readdir, rm } from "node:fs/promises";
