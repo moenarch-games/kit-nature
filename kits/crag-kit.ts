@@ -674,7 +674,7 @@ export async function buildCragKit({ outDir, log = () => {} }: { outDir: string;
     lineage: {
       recipe: { script: "kits/recipes/crag.py", sha256: source.sha256, common: { script: "adapters/blender/kit_common.py", sha256: common.sha256 }, blenderVersion: source.blenderVersion },
       outcrops: {
-        script: "adapters/blender/cliff_outcrop.py", sha256: outcropSource.sha256, limestone: { script: "kits/recipes/limestone_rocks.py", sha256: limestoneSource.sha256 },
+        script: "adapters/blender/cliff_outcrop.py", sha256: outcropSource.sha256, limestone: { script: "adapters/blender/limestone_rocks.py", sha256: limestoneSource.sha256 },
         lod: { script: "adapters/blender/nature_lod.py", sha256: lodSource.sha256 }, collisionPieces: await convexLineage(),
       },
       lodBake: baked.recipe,

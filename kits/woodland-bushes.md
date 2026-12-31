@@ -2,7 +2,7 @@
 
 ![The twelve bushes beside a person](woodland-bushes.jpg)
 
-Dark woodland-edge shrubs ([#532](https://github.com/moritzbrantner/asset-tooling/issues/532), regrown with MTree in [#1494](https://github.com/moritzbrantner/asset-tooling/issues/1494) to stand beside the [Greyhaven trees](greyhaven-trees.md)), built to the [kit standard](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/kit-standard.md). It is one habitat on purpose: plants from other habitats, such as ferns, belong in another area's set. It is a reproducible Blender recipe, [`recipes/woodland_bushes.py`](recipes/woodland_bushes.py), released as `woodland-bushes` (`woodland-bushes.kit.tar`).
+Dark woodland-edge shrubs ([#532](https://github.com/moritzbrantner/asset-tooling/issues/532), regrown with MTree in [#1494](https://github.com/moritzbrantner/asset-tooling/issues/1494) to stand beside the [Greyhaven trees](greyhaven-trees.md)), built to the [kit standard](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/kit-standard.md). It is one habitat on purpose: plants from other habitats, such as ferns, belong in another area's set. It is a reproducible Blender recipe, [`woodland_bushes.py`](https://github.com/moritzbrantner/asset-tooling/blob/main/adapters/blender/woodland_bushes.py), released as `woodland-bushes` (`woodland-bushes.kit.tar`).
 
 ## Build
 
@@ -11,7 +11,7 @@ bun scripts/install-mtree.ts   # once: the pinned MTree archive
 ASSET_TOOLING_BLENDER=<blender> bun kits/woodland-bushes.ts [--textures full|half]
 ```
 
-[`woodland-bushes.ts`](woodland-bushes.ts) runs the recipe once per piece and level, imports each GLB through `scene.import.gltf@2`, bakes the impostors, encodes the textures to KTX2 and packs the tar with `lineage.json`, `descriptor.json` and `export.ref.json`. It needs KTX-Software's `ktx` CLI, the [MTree archive](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/mtree.md#the-pin) and the two hydrated Quaternius bark payloads (`git lfs pull --include="assets/canonical/quaternius.stylized-nature-megakit-standard.bark-normaltree-*/**"`), but no network or GPU. Snap Blender reads and writes only under `$HOME`, so set `TMPDIR` there.
+[`build-woodland-bushes.ts`](https://github.com/moritzbrantner/asset-tooling/blob/main/scripts/build-woodland-bushes.ts) runs the recipe once per piece and level, imports each GLB through `scene.import.gltf@2`, bakes the impostors, encodes the textures to KTX2 and packs the tar with `lineage.json`, `descriptor.json` and `export.ref.json`. It needs KTX-Software's `ktx` CLI, the [MTree archive](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/mtree.md#the-pin) and the two hydrated Quaternius bark payloads (`git lfs pull --include="assets/canonical/quaternius.stylized-nature-megakit-standard.bark-normaltree-*/**"`), but no network or GPU. Snap Blender reads and writes only under `$HOME`, so set `TMPDIR` there.
 
 ## How a bush is grown
 

@@ -24,7 +24,7 @@ export const RIVER_KIT: BakedRockKit<RiverPart> = {
   release: "river-stones", tarName: "river-stones.kit.tar", keyPrefix: "river-stones.kit", material: "river-stone",
   descriptorSchema: "river-stones-descriptor-v1", descriptorAttachment: "river-stones-descriptor", parts: RIVER_PARTS,
   readRecipe,
-  recipe: "kits/recipes/river_stones.py", recipeInputs: { outcrop: "adapters/blender/cliff_outcrop.py", limestone: "kits/recipes/limestone_rocks.py", scan: ROCK_SCAN_RECIPE, grade: "adapters/blender/stone_grade.py" },
+  recipe: "kits/recipes/river_stones.py", recipeInputs: { outcrop: "adapters/blender/cliff_outcrop.py", limestone: "adapters/blender/limestone_rocks.py", scan: ROCK_SCAN_RECIPE, grade: "adapters/blender/stone_grade.py" },
   sources: {
     rockColour: "poly-haven.rock-boulder-dry-diff-2k-jpg",
     rockHeight: "poly-haven.rock-boulder-dry-disp-2k-jpg",

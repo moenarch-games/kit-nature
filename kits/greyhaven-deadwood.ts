@@ -29,7 +29,7 @@ export const DEADWOOD_KIT: BakedRockKit<DeadwoodPiece> = {
   recipe: "kits/recipes/greyhaven_deadwood.py",
   recipeInputs: {
     outcrop: "adapters/blender/cliff_outcrop.py", scan: ROCK_SCAN_RECIPE, relief: "adapters/blender/high_to_low.py", bake: "adapters/blender/lod_bake.py",
-    limestone: "kits/recipes/limestone_rocks.py", trees: "adapters/blender/greyhaven_trees.py",
+    limestone: "adapters/blender/limestone_rocks.py", trees: "adapters/blender/greyhaven_trees.py",
   },
   sources: {
     mossColour: "poly-haven.mossy-rock-diff-2k-jpg", soilColour: "poly-haven.forrest-ground-01-diff-2k-jpg",

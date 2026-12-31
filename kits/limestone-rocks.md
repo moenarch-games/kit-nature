@@ -2,7 +2,7 @@
 
 ![Outcrops, a ledge, blocks and scree](limestone-rocks.jpg)
 
-Greyhaven's rock: low, level-bedded outcrops, a long ledge, square-edged fallen blocks and loose scree, built to the [kit standard](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/kit-standard.md) ([#536](https://github.com/moritzbrantner/asset-tooling/issues/536)). Rock kits come one per geology, the way the [Outpost](https://github.com/moenarch-games/kit-places/blob/main/kits/outpost-kit.md) and [sandstone](https://github.com/moenarch-games/kit-places/blob/main/kits/sandstone-kit.md) kits are separate house kits, so an area picks its own. It is a reproducible Blender recipe, [`recipes/limestone_rocks.py`](recipes/limestone_rocks.py), released as `limestone-rocks` (`limestone-rocks.kit.tar`). No game places it yet.
+Greyhaven's rock: low, level-bedded outcrops, a long ledge, square-edged fallen blocks and loose scree, built to the [kit standard](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/kit-standard.md) ([#536](https://github.com/moritzbrantner/asset-tooling/issues/536)). Rock kits come one per geology, the way the [Outpost](https://github.com/moenarch-games/kit-places/blob/main/kits/outpost-kit.md) and [sandstone](https://github.com/moenarch-games/kit-places/blob/main/kits/sandstone-kit.md) kits are separate house kits, so an area picks its own. It is a reproducible Blender recipe, [`limestone_rocks.py`](https://github.com/moritzbrantner/asset-tooling/blob/main/adapters/blender/limestone_rocks.py), released as `limestone-rocks` (`limestone-rocks.kit.tar`). No game places it yet.
 
 ## Build
 
@@ -10,7 +10,7 @@ Greyhaven's rock: low, level-bedded outcrops, a long ledge, square-edged fallen 
 ASSET_TOOLING_BLENDER=<blender> bun kits/limestone-rocks.ts [--textures full|half]
 ```
 
-[`limestone-rocks.ts`](limestone-rocks.ts) runs the recipe once per piece, imports each GLB through `scene.import.gltf@2`, makes `lod1` and `lod2` with [`nature_lod.py`](https://github.com/moritzbrantner/asset-tooling/blob/main/adapters/blender/nature_lod.py), packs the baked maps into one atlas and encodes it to KTX2. It takes about 5 minutes and needs KTX-Software's `ktx` CLI and the hydrated scans, but no network or GPU. Snap Blender reads and writes only under `$HOME`, so set `TMPDIR` there.
+[`build-limestone-rocks.ts`](https://github.com/moritzbrantner/asset-tooling/blob/main/scripts/build-limestone-rocks.ts) runs the recipe once per piece, imports each GLB through `scene.import.gltf@2`, makes `lod1` and `lod2` with [`nature_lod.py`](https://github.com/moritzbrantner/asset-tooling/blob/main/adapters/blender/nature_lod.py), packs the baked maps into one atlas and encodes it to KTX2. It takes about 5 minutes and needs KTX-Software's `ktx` CLI and the hydrated scans, but no network or GPU. Snap Blender reads and writes only under `$HOME`, so set `TMPDIR` there.
 
 ```sh
 git -C ../asset-tooling lfs pull --include="assets/canonical/poly-haven.rock-face-03-*/**,assets/canonical/poly-haven.forrest-ground-01-diff-2k-jpg/**,assets/canonical/poly-haven.rocks-ground-02-diff-2k-jpg/**,assets/canonical/poly-haven.mossy-rock-diff-2k-jpg/**,assets/canonical/poly-haven.rock-moss-set-0*/**,assets/canonical/poly-haven.namaqualand-boulder-03-*/**"
@@ -60,4 +60,4 @@ Every solid piece also declares `mossSites`, where the moss kit's `top-cap` lies
 - A long thin rock needs a coarser `detail`, or the cut collapses its body.
 - For another size or triangle count, also change `SHIPPED_FOOTPRINTS` and `SCULPTED` in the test below, and `OUTCROP_FITS` in the build script (the descriptor's `fit`).
 
-The scanned pieces' tables are at the top of the recipe, their scans and members in `SCANNED` and `BOUNDS`. `test/limestone-rocks.test.ts` checks the bundle, footprints, scans, volumes, collision, LODs, moss mask and cost limit.
+The scanned pieces' tables are at the top of the recipe, their scans and members in `SCANNED` and `BOUNDS`. asset-tooling's `test/blender/limestone-rocks/limestone-rocks.test.ts` checks the bundle, footprints, scans, volumes, collision, LODs, moss mask and cost limit.
