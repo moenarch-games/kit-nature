@@ -161,4 +161,4 @@ export async function buildSurfaceDetail({ outDir, log = () => {} }: { outDir: s
   return { ...exported, descriptor, lineage: { release: SURFACE_DETAIL_RELEASE, generator: descriptor.generator, ktx: tool, maps: [...DETAIL_MAPS] } };
 }
 
-if (import.meta.main) await releaseKit({ name: SURFACE_DETAIL_RELEASE, tar: SURFACE_DETAIL_TAR, budget: BUDGET, build: buildSurfaceDetail });
+if (import.meta.main) await releaseKit({ name: SURFACE_DETAIL_RELEASE, tar: SURFACE_DETAIL_TAR, budget: BUDGET, descriptor: SURFACE_DETAIL_DESCRIPTOR_FILE, build: buildSurfaceDetail });
