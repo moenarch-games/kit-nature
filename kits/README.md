@@ -4,7 +4,7 @@
 
 ## Changing a kit
 
-[asset-tooling](https://github.com/moritzbrantner/asset-tooling) is the tool: a checkout beside this repository, with `bun install` done, Blender (`mise run setup:blender` there) and KTX-Software's `ktx`.
+[asset-tooling](https://github.com/moritzbrantner/asset-tooling) is the tool: a checkout beside this repository, with `bun install` done, Blender (`mise run setup:blender` there) and KTX-Software's `ktx`. Rocks, crags and dead wood also need `bun scripts/install-coacd.ts` there, trees and bushes `bun scripts/install-mtree.ts`.
 
 ```sh
 ASSET_TOOLING_BLENDER=<blender> bun kits/ivy.ts
