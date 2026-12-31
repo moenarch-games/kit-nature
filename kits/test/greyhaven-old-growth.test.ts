@@ -38,7 +38,7 @@ test("wind weights move from the recipe's two extra UV maps into COLOR_1 on the 
   assert.deepEqual([...foliage.getAttribute("COLOR_1")!.getArray()!].map((value) => Number(value.toFixed(4))), [0.2, 1, 0.7, 1, 0.5, 0.75, 0.1, 1, 1, 0, 0, 1]);
   for (const p of [foliage, bark]) assert.deepEqual(p.listSemantics().filter((s) => s.startsWith("TEXCOORD_")), []);
   assert.equal(bark.getAttribute("COLOR_1"), null);
-  assert.equal(OLD_GROWTH_RELEASE, "greyhaven-old-growth", "one rolling release, never numbered");
+  assert.equal(OLD_GROWTH_RELEASE, "greyhaven-old-growth", "the release is named after the kit");
 });
 
 // #1112: the bark tubes (trunks, flanges, limbs, roots, branches) face outward at every level,

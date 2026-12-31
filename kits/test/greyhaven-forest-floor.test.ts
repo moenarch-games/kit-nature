@@ -23,7 +23,7 @@ test("the forest floor spec runs the packaged recipe, with the meadow and marsh 
   const spec = createFloorSpec({ piece: "leaf-litter", level: 1, hashes, blenderVersion: "5.2.2" });
   assert.deepEqual(spec.parameters, { blenderVersion: "5.2.2", arguments: { schemaVersion: 1, piece: "leaf-litter", level: 1 } });
   assert.equal(spec.assetId, "greyhaven-forest-floor.kit.leaf-litter");
-  assert.equal(FLOOR_RELEASE, "greyhaven-forest-floor", "one rolling release, never numbered");
+  assert.equal(FLOOR_RELEASE, "greyhaven-forest-floor", "the release is named after the kit");
 });
 
 test("the recipe builds a verified, cheap walk-through forest floor kit on one cut-out atlas", {

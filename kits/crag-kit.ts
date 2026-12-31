@@ -43,7 +43,7 @@ import { readRecipe, releaseKit } from "./release.ts";
 
 /** What the kit may cost: crag-rock, the macro texture's quad, outcrop-rock, crag-baked (#1024) and outcrop-rock-object, the outcrops' object-space normal page (#1038). */
 export const BUDGET = { materials: 5, textureMemoryMB: 56, downloadMB: 24 };
-/** One rolling release (Atlas Decision 7.1.5), never numbered. */
+/** The name of the release: the newest build is under it, and each build stays as `<name>-v<N>` (publish-kit.sh). */
 export const CRAG_RELEASE = "crag-kit";
 export const CRAG_TAR_NAME = "crag.kit.tar";
 export const CRAG_KEY_PREFIX = "crag.kit";

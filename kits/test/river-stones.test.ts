@@ -40,7 +40,7 @@ test("the river spec runs the packaged recipe for exactly one piece, with its sc
   });
   assert.deepEqual(spec.parameters, { blenderVersion: "5.2.2", arguments: { schemaVersion: 1, part: "bank-1" } });
   assert.equal(spec.assetId, "river-stones.kit.bank-1");
-  assert.equal(RIVER_RELEASE, "river-stones", "one rolling release, never numbered");
+  assert.equal(RIVER_RELEASE, "river-stones", "the release is named after the kit");
   for (const scan of Object.keys(RIVER_SCANS)) assert.equal(spec.inputs[`scan:${scan}:gltf`]!.path, `scan-${scan}-gltf.gltf`);
 });
 

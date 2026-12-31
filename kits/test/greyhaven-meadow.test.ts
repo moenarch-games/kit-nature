@@ -33,7 +33,7 @@ test("the meadow spec runs the packaged recipe for exactly one piece and level",
     assert.throws(() => parseMeadowRecipe({ grassTallHeightScale }), /grassTallHeightScale/);
   }
   assert.equal(spec.assetId, "greyhaven-meadow.kit.flowers-red");
-  assert.equal(MEADOW_RELEASE, "greyhaven-meadow", "one rolling release, never numbered");
+  assert.equal(MEADOW_RELEASE, "greyhaven-meadow", "the release is named after the kit");
 });
 
 test("the same recipe accepts dryness, height, or both", () => {

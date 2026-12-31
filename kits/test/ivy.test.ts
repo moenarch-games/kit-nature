@@ -17,7 +17,7 @@ test("the ivy spec runs the packaged recipe for exactly one level of one piece",
   const spec = createIvySpec({ piece: "curtain", level: 1, scriptSha256: "a".repeat(64), blenderVersion: "5.2.2" });
   assert.deepEqual(spec.parameters, { blenderVersion: "5.2.2", arguments: { schemaVersion: 1, piece: "curtain", level: 1 } });
   assert.equal(spec.assetId, "ivy.kit.curtain");
-  assert.equal(IVY_RELEASE, "ivy", "one rolling release, never numbered");
+  assert.equal(IVY_RELEASE, "ivy", "the release is named after the kit");
 });
 
 test("the recipe builds a verified, reproducible kit on one atlas within its limits", {

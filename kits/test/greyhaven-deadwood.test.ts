@@ -30,7 +30,7 @@ test("the deadwood spec runs the packaged recipe for exactly one piece, with its
   assert.deepEqual(spec.parameters, { blenderVersion: "5.2.2", arguments: { schemaVersion: 1, part: "root-plate" } });
   for (const scan of Object.keys(DEADWOOD_SCANS)) assert.equal(spec.inputs[`scan:${scan}:gltf`]!.path, `scan-${scan}-gltf.gltf`);
   assert.equal(spec.assetId, "greyhaven-deadwood.kit.root-plate");
-  assert.equal(DEADWOOD_RELEASE, "greyhaven-deadwood", "one rolling release, never numbered");
+  assert.equal(DEADWOOD_RELEASE, "greyhaven-deadwood", "the release is named after the kit");
   assert.ok(DEADWOOD_LOD_DISTANCES[0] >= 60 && DEADWOOD_LOD_DISTANCES[1] >= 180, "full detail to at least 60 m, the last level beyond 180 m");
 });
 
