@@ -11,7 +11,7 @@ export const readRecipe = (name: string) => readKitRecipe(path.join(import.meta.
 
 /** The command line of a kit whose build packs `tar` and returns its descriptor. */
 export function releaseKit({ name, tar, budget, descriptor = "descriptor.json", files = [], build }: {
-  name: string; tar: string; budget: Options["budget"]; descriptor?: string; /** What the release has beside the usual files. */ files?: string[]; build: (options: { outDir: string; log: (line: string) => void }) => Promise<Awaited<ReturnType<Options["build"]>> & { descriptor: unknown }>;
+  name: string; tar: string; budget: NonNullable<Options["budget"]>; descriptor?: string; /** What the release has beside the usual files. */ files?: string[]; build: (options: { outDir: string; log: (line: string) => void }) => Promise<Awaited<ReturnType<Options["build"]>> & { descriptor: unknown }>;
 }) {
   return runGameKit({
     repository: REPOSITORY, name, budget, files: [tar, `${tar}.sha256`, "export.ref.json", descriptor, ...files],
