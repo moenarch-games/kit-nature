@@ -8,9 +8,14 @@ A kit that only one game uses lives in that game.
 
 | Kit | What it is | Used by | Download |
 | --- | --- | --- | --- |
+| [`crag-kit`](kits/crag-kit.md) | cliffs, buttresses and outcrops for tall crags | mmorpg, worldgen | [files](https://github.com/moenarch-games/kit-nature/releases/tag/crag-kit) |
 | [`greyhaven-deadwood`](kits/greyhaven-deadwood.md) | logs, stumps, a root plate and loose branches | mmorpg, worldgen | [files](https://github.com/moenarch-games/kit-nature/releases/tag/greyhaven-deadwood) |
+| [`greyhaven-forest-floor`](kits/greyhaven-forest-floor.md) | ferns, bracken, spring flowers, mushrooms and leaf litter | mmorpg, worldgen | [files](https://github.com/moenarch-games/kit-nature/releases/tag/greyhaven-forest-floor) |
+| [`greyhaven-meadow`](kits/greyhaven-meadow.md) | meadow grass with buttercups, daisies and clover | mmorpg, worldgen | [files](https://github.com/moenarch-games/kit-nature/releases/tag/greyhaven-meadow) |
+| [`greyhaven-old-growth`](kits/greyhaven-old-growth.md) | ancient trees and the pieces of an old forest | mmorpg, worldgen | [files](https://github.com/moenarch-games/kit-nature/releases/tag/greyhaven-old-growth) |
 | [`ivy`](kits/ivy.md) | seven pieces of ivy to lay over stone | mmorpg, worldgen | [files](https://github.com/moenarch-games/kit-nature/releases/tag/ivy) |
 | [`limestone-rocks`](kits/limestone-rocks.md) | bedded outcrops, a ledge, blocks and scree | crusader, medieval, mmorpg, worldgen | [files](https://github.com/moenarch-games/kit-nature/releases/tag/limestone-rocks) |
+| [`moss`](kits/moss.md) | cushions of moss for stone and shady ground | mmorpg, worldgen | [files](https://github.com/moenarch-games/kit-nature/releases/tag/moss) |
 | [`river-stones`](kits/river-stones.md) | boulders, stepping stones, cobbles and gravel for a brook | mmorpg, worldgen | [files](https://github.com/moenarch-games/kit-nature/releases/tag/river-stones) |
 
 Each release holds the kit as one archive, with its checksum, the description of its pieces (`descriptor.json`) and what it was built from (`lineage.json`). `<name>` is always the newest build; `<name>-v<N>` are the builds that stay, for a game to pin. The recipes that build them are in [`kits/`](kits/README.md).
@@ -21,15 +26,10 @@ These kits belong here but have not moved yet. Until then their downloads are in
 
 | Kit | Used by | Guide | Download |
 | --- | --- | --- | --- |
-| `crag-kit` | mmorpg, worldgen | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/crag-kit.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/crag-kit) |
-| `greyhaven-forest-floor` | mmorpg, worldgen | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/greyhaven-forest-floor.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/greyhaven-forest-floor) |
-| `greyhaven-meadow` | mmorpg, worldgen | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/greyhaven-meadow.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/greyhaven-meadow) |
 | `greyhaven-nature` | mmorpg, worldgen |  | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/greyhaven-nature) |
-| `greyhaven-old-growth` | mmorpg, worldgen | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/greyhaven-old-growth.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/greyhaven-old-growth) |
 | `greyhaven-pines` | medieval, mmorpg, worldgen | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/greyhaven-pines.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/greyhaven-pines) |
 | `greyhaven-terrain` | medieval, mmorpg, worldgen | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/greyhaven-terrain.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/greyhaven-terrain) |
 | `greyhaven-trees` | crusader, medieval, worldgen | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/greyhaven-trees.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/greyhaven-trees) |
-| `moss` | mmorpg, worldgen | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/moss.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/moss) |
 | `surface-detail` | mmorpg, raid-defense, worldgen | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/surface-detail.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/surface-detail) |
 | `woodland-bushes` | crusader, medieval, worldgen | [guide](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/woodland-bushes.md) | [files](https://github.com/moritzbrantner/asset-tooling/releases/tag/woodland-bushes) |
 
