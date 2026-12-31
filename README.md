@@ -20,6 +20,7 @@ A kit that only one game uses lives in that game.
 | [`ivy`](kits/ivy.md) | seven pieces of ivy to lay over stone | mmorpg, worldgen | [files](https://github.com/moenarch-games/kit-nature/releases/tag/ivy) |
 | [`limestone-rocks`](kits/limestone-rocks.md) | bedded outcrops, a ledge, blocks and scree | crusader, medieval, mmorpg, worldgen | [files](https://github.com/moenarch-games/kit-nature/releases/tag/limestone-rocks) |
 | [`moss`](kits/moss.md) | cushions of moss for stone and shady ground | mmorpg, worldgen | [files](https://github.com/moenarch-games/kit-nature/releases/tag/moss) |
+| [`procedural-materials`](kits/procedural-materials.md) | thirteen tiling materials: stone, wood, cloth, grass, dirt, mud, moss, sand and snow | zoo, render-engine's benchmarks | [files](https://github.com/moenarch-games/kit-nature/releases/tag/procedural-materials) |
 | [`river-stones`](kits/river-stones.md) | boulders, stepping stones, cobbles and gravel for a brook | mmorpg, worldgen | [files](https://github.com/moenarch-games/kit-nature/releases/tag/river-stones) |
 | [`surface-detail`](kits/surface-detail.md) | eight fine relief maps for stone, bark, ground, plaster and wood | mmorpg, raid-defense, worldgen | [files](https://github.com/moenarch-games/kit-nature/releases/tag/surface-detail) |
 | [`woodland-bushes`](kits/woodland-bushes.md) | hazel, hawthorn and bramble for a wood's edge | crusader, medieval, worldgen | [files](https://github.com/moenarch-games/kit-nature/releases/tag/woodland-bushes) |

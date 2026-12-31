@@ -17,7 +17,7 @@ test("the moss spec runs the packaged recipe for exactly one level of one piece"
   const spec = createMossSpec({ piece: "scatter", level: 2, scriptSha256: "a".repeat(64), outcropSha256: "b".repeat(64), scanSha256: "c".repeat(64), blenderVersion: "5.2.2" });
   assert.deepEqual(spec.parameters, { blenderVersion: "5.2.2", arguments: { schemaVersion: 1, piece: "scatter", level: 2 } });
   assert.equal(spec.assetId, "moss.kit.scatter");
-  assert.equal(MOSS_RELEASE, "moss", "one rolling release, never numbered");
+  assert.equal(MOSS_RELEASE, "moss", "the release is named after the kit");
 });
 
 test("the recipe builds a verified, reproducible kit on one atlas within its limits", {

@@ -53,7 +53,7 @@ Every solid piece also declares `mossSites`, where the moss kit's `top-cap` lies
 
 1. Open the file in [ProcGen Studio](https://github.com/moritzbrantner/procgen-studio)'s Geometry project (`--workflow <file>`), change the settings and run it.
 2. Save the graph over the file, and open a pull request with it.
-3. The merge builds the kit from the graph and publishes it as `limestone-rocks`, like any other source of the kit. `gh workflow run publish-releases.yml -f release=limestone-rocks` builds and publishes it again from `main`.
+3. After the merge the kit is built here from the graph and published like any other change to it ([`README.md`](README.md#publishing-it)).
 
 - **What the build runs:** the nodes `<piece>-baked` for `outcrop-1`, `outcrop-2` and `ledge`, with every node they read ([a saved graph](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/geometry-nodes.md#a-saved-graph)). A node added on the way runs too. Keep the IDs `<piece>`, `<piece>-simplified` and `<piece>-baked`: the kit takes the hull from the first and the layered trial's masks from the second.
 - **Pack Atlas and Grade Stone** are for looking at the three pieces together in Studio. The kit packs and grades them with its scanned pieces, so changing those two nodes doesn't change the kit.

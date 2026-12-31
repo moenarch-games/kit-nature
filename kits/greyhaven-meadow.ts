@@ -27,7 +27,7 @@ export type MeadowPiece = (typeof MEADOW_PIECES)[number];
 /** Full detail and the reduced level: scatter is not drawn beyond 60 m, so it needs no far card (#586). */
 export const MEADOW_VARIANTS = ["default", "lod1"] as const;
 export const MEADOW_KEY_PREFIX = "greyhaven-meadow.kit";
-/** One rolling release (Atlas Decision 7.1.5), never numbered. */
+/** The name of the release: the newest build is under it, and each build stays as `<name>-v<N>` (publish-kit.sh). */
 export const MEADOW_RELEASE = "greyhaven-meadow";
 export const MEADOW_TAR_NAME = "greyhaven-meadow.kit.tar";
 export const MEADOW_MATERIAL = "Greyhaven_Meadow";

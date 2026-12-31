@@ -27,7 +27,7 @@ export type FloorPiece = (typeof FLOOR_PIECES)[number];
 /** Full detail and the reduced level: scatter is not drawn beyond 60 m, so it needs no far card (#586). */
 export const FLOOR_VARIANTS = ["default", "lod1"] as const;
 export const FLOOR_KEY_PREFIX = "greyhaven-forest-floor.kit";
-/** One rolling release (Atlas Decision 7.1.5), never numbered. */
+/** The name of the release: the newest build is under it, and each build stays as `<name>-v<N>` (publish-kit.sh). */
 export const FLOOR_RELEASE = "greyhaven-forest-floor";
 export const FLOOR_TAR_NAME = "greyhaven-forest-floor.kit.tar";
 export const FLOOR_MATERIAL = "Greyhaven_Forest_Floor";

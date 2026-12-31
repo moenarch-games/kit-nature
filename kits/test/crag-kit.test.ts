@@ -44,7 +44,7 @@ test("the crag spec runs the packaged recipe with one part at one level, from CC
   assert.equal(spec.assetId, "crag.kit.face-climb-2");
   assert.deepEqual(Object.keys(spec.inputs).sort(), ["arm", "boulder", "common", "diff", "grade", "moss", "normal", "script"]);
   assert.equal(CRAG_MODULES.length, 13);
-  assert.equal(CRAG_RELEASE, "crag-kit", "one rolling release, never numbered");
+  assert.equal(CRAG_RELEASE, "crag-kit", "the release is named after the kit");
   assert.ok(ROLLING_RELEASES.some((r) => r.name === CRAG_RELEASE && r.script === "../crag-kit.ts" && r.blender && r.lfs && r.ktx));
   for (const id of Object.values(CRAG_SOURCES)) {
     const source = sources.find((item: any) => item.id === id);

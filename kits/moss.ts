@@ -27,7 +27,7 @@ export const MOSS_PIECES = ["top-cap", "edge-drape", "foot-ring", "step-strip", 
 export type MossPiece = (typeof MOSS_PIECES)[number];
 export const MOSS_VARIANTS = ["default", "lod1", "lod2"] as const;
 export const MOSS_KEY_PREFIX = "moss.kit";
-/** One rolling release (Atlas Decision 7.1.5), never numbered. */
+/** The name of the release: the newest build is under it, and each build stays as `<name>-v<N>` (publish-kit.sh). */
 export const MOSS_RELEASE = "moss";
 export const MOSS_TAR_NAME = "moss.kit.tar";
 export const MOSS_MATERIAL = "moss";

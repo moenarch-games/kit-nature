@@ -45,7 +45,7 @@ export type OldGrowthPiece = (typeof OLD_GROWTH_PIECES)[number];
 /** Pieces with collision: each tree's trunk tube and the boulder. Everything else is walk-through. */
 export const OLD_GROWTH_COLLIDERS: readonly OldGrowthPiece[] = [...OLD_GROWTH_TREES, "boulder-mossy"];
 export const OLD_GROWTH_KEY_PREFIX = "greyhaven-old-growth.kit";
-/** One rolling release (Atlas Decision 7.1.5), never numbered. */
+/** The name of the release: the newest build is under it, and each build stays as `<name>-v<N>` (publish-kit.sh). */
 export const OLD_GROWTH_RELEASE = "greyhaven-old-growth";
 export const OLD_GROWTH_TAR_NAME = "greyhaven-old-growth.kit.tar";
 export const OLD_GROWTH_BARK = "Greyhaven_Old_Growth_Bark";

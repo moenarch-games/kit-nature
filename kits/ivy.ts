@@ -21,7 +21,7 @@ export const IVY_PIECES = ["wall-patch", "curtain", "ground-creeper", "pedestal-
 export type IvyPiece = (typeof IVY_PIECES)[number];
 export const IVY_VARIANTS = ["default", "lod1", "lod2"] as const;
 export const IVY_KEY_PREFIX = "ivy.kit";
-/** One rolling release (Atlas Decision 7.1.5), never numbered. */
+/** The name of the release: the newest build is under it, and each build stays as `<name>-v<N>` (publish-kit.sh). */
 export const IVY_RELEASE = "ivy";
 export const IVY_TAR_NAME = "ivy.kit.tar";
 export const IVY_LEAF_MATERIAL = "ivy-leaves";
