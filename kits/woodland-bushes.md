@@ -44,7 +44,7 @@ Metres, +Y up, right-handed, origin at the centre of the footprint on the ground
 | `lod2` | 294–320 | 240 m | 56 large cards over a dark 90-triangle core, so the outline stays ragged |
 | `impostor` | 8 | | an [octahedral impostor](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/impostors.md) (#1060), 16 × 16 views of 16 px |
 
-The distances are the same for every size of bush (`WOODLAND_BUSH_LOD_DISTANCES`). The descriptor (the `woodland-bushes-descriptor` attachment on the first piece) has `lodSelection`, `impostorRule`, and per-piece `lods`, `crown`, `growth` and `impostor` (its layout), in the format of the [nature bundle](https://github.com/moritzbrantner/asset-tooling/blob/main/docs/greyhaven-nature-bundle.md#levels-of-detail).
+The distances are the same for every size of bush (`WOODLAND_BUSH_LOD_DISTANCES`). The descriptor (the `woodland-bushes-descriptor` attachment on the first piece) has `lodSelection`, `impostorRule`, and per-piece `lods`, `crown`, `growth` and `impostor` (its layout), in the format of the [nature bundle](greyhaven-nature.md#levels-of-detail).
 
 **Wind.** Every vertex carries `_WIND`, as the trees do: x the branch weight (0 at the foot, 1 at the outermost tips), y the leaf flutter (1 on cards, 0 on wood and the far core), z a phase, one per stem with its twigs close to it, so the stems move against each other. render-engine reads it as `WindWeights::Attribute`; without it a bush fell back to weights by height and bobbed as one piece. The impostor's weights are 0.
 
