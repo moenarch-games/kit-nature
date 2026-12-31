@@ -28,7 +28,7 @@ import { NATURE_CHAIN_DISTANCES, NATURE_IMPOSTORS } from "asset-tooling/greyhave
 import { COLLISION_PIECES_RULE, treeCollisionPieces, type WoodAxis } from "asset-tooling/scripts/tree-collision.ts";
 
 import { TOOLING as ROOT } from "asset-tooling/game-kit.ts";
-import { readRecipe, releaseKit } from "./release.ts";
+import { readRecipe, recipePath, releaseKit } from "./release.ts";
 
 /** What the kit may cost. */
 export const BUDGET = { materials: 3, textureMemoryMB: 6, downloadMB: 6 };
@@ -261,7 +261,7 @@ export async function buildGreyhavenOldGrowth({ outDir, log = () => {} }: { outD
     lineage: {
       recipe: {
         script: "kits/recipes/greyhaven_old_growth.py", sha256: source.sha256, blenderVersion: source.blenderVersion,
-        siblings: Object.fromEntries(Object.entries(siblings).map(([name, sibling]) => [name, { script: `kits/recipes/${sibling.file}`, sha256: sibling.sha256 }])),
+        siblings: Object.fromEntries(Object.entries(siblings).map(([name, sibling]) => [name, { script: recipePath(sibling.file), sha256: sibling.sha256 }])),
         impostor: { script: "adapters/blender/lod_impostor.py", sha256: impostorRecipe.sha256 }, mtree: MTREE_SOURCE,
       },
       sources: Object.fromEntries(Object.entries(OLD_GROWTH_SOURCES).map(([name, [id]]) => [name, { id, license: "CC0-1.0", asset: catalogued[name] }])),

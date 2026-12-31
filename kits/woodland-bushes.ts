@@ -17,7 +17,7 @@ import { MTREE_SOURCE, readMtreeArchive } from "asset-tooling/mtree.ts";
 import { NATURE_LOD_METRIC, NATURE_LOD_REFERENCE_FOV_Y } from "asset-tooling/greyhaven-nature-lods.ts";
 import { packVegetationStreams } from "asset-tooling/vegetation-streams.ts";
 import { TREES_BARK_NORMAL_SOURCE, TREES_BARK_SOURCE, importTreeBarkSources } from "asset-tooling/scripts/build-greyhaven-trees.ts";
-import { readRecipe, releaseKit } from "./release.ts";
+import { readRecipe, recipePath, releaseKit } from "./release.ts";
 
 /** What the kit may cost. */
 export const BUDGET = { materials: 3, textureMemoryMB: 6.5, downloadMB: 7.5, maxTriangles: 3000, maxDrawCalls: 2 };
@@ -222,7 +222,7 @@ export async function buildWoodlandBushes({ outDir, recipe: input = resolveWoodl
     ...packed, descriptor, recipe,
     lineage: {
       recipe: {
-        ...Object.fromEntries((["trees", "orchard", "lod", "mtreeTree"] as const).map((name) => [name, { script: `kits/recipes/${inputs[name].path}`, sha256: inputs[name].sha256 }])),
+        ...Object.fromEntries((["trees", "orchard", "lod", "mtreeTree"] as const).map((name) => [name, { script: recipePath(inputs[name].path), sha256: inputs[name].sha256 }])),
         script: "kits/recipes/woodland_bushes.py", sha256: inputs.script.sha256, blenderVersion, mtree: { id: MTREE_SOURCE.id, version: MTREE_SOURCE.version, sha256: MTREE_SOURCE.sha256 },
         impostor: { operation: "mesh.impostor.octahedral@1", script: "adapters/blender/lod_impostor.py", sha256: (await readRecipe("lod_impostor.py")).sha256 },
       },
