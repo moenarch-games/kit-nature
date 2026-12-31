@@ -99,7 +99,7 @@ Three materials:
 - `Greyhaven_Old_Growth_Foliage`, cut-out and double-sided, a 1024 px KTX2 atlas: eight 256 px cells (two oak and two beech leaf clusters, two yew sprig clusters, two polypody fronds) and four 256 × 512 px hart's-tongue fronds, all painted in colour.
 - `Impostor`, the trees' impostor atlases (`lod_impostor.py`'s material, as in `greyhaven-nature`).
 
-The kit costs 3 materials, 5.0 MiB of texture memory and a 4.6 MiB download, at most 2 draw calls per piece; the tar is 5.0 MB (`budget` in [`releases/greyhaven-old-growth.json`](https://github.com/moritzbrantner/asset-tooling/blob/main/releases/greyhaven-old-growth.json)).
+The kit costs 3 materials, 5.0 MiB of texture memory and a 4.6 MiB download, at most 2 draw calls per piece; the tar is 5.0 MB (`BUDGET` in [`greyhaven-old-growth.ts`](greyhaven-old-growth.ts)).
 
 ## Edit
 
